@@ -1,5 +1,5 @@
 [project]
-name = "lsd-mcp"
+name = "iflow-mcp_lsd-so-lsd-mcp"
 version = "0.1.1"
 description = "Connect Claude to the internet with LSD SQL"
 readme = "README.md"
@@ -8,3 +8,6 @@ dependencies = [
     "mcp[cli]>=1.2.1",
     "psycopg2-binary>=2.9.10",
 ]
+
+[project.scripts]
+lsd-mcp = "app:main"
